@@ -2,8 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://shengfeng2019.github.io/blog/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://shengfeng2019.github.io/blog/1238200453351131939.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://shengfeng2019.github.io/blog/3315420127312804205.html</loc>
